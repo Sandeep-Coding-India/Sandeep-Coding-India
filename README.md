@@ -1,6 +1,6 @@
-💫 Hi 👋, I'm Sandeep Yadav
+**💫 Hi 👋, I'm Sandeep Yadav**
 
-A Passionate Aspiring Software Developer || Python Developer || Full Stack Developer || AI/ML Enthusiast from India 🇮🇳
+**A Passionate Aspiring Software Developer || Python Developer || Full Stack Developer || AI/ML Enthusiast from India 🇮🇳**
 
 Email Me 👉 ✉️ Santrix.verse@gmail.com For Collaboration, Projects or Anything Tech Related! 🚀
 
