@@ -1,21 +1,21 @@
-**💫 Hi 👋, I'm Sandeep Yadav**
+#**💫 Hi 👋, I'm Sandeep Yadav**
 
 **A Passionate Aspiring Software Developer || Python Developer || Full Stack Developer || AI/ML Enthusiast from India 🇮🇳**
 
-Email Me 👉 ✉️ Santrix.verse@gmail.com For Collaboration, Projects or Anything Tech Related! 🚀
+**Email Me 👉 ✉️ Santrix.verse@gmail.com** For Collaboration, Projects or Anything Tech Related! 🚀
 
-- 🔭 I'm currently working on: FaceAttend – AI-Powered Face Recognition Attendance System & BreatheEasy – AI-Based Air Quality Forecasting Platform.
-- 🌱 I'm currently learning: Python, Artificial Intelligence, Machine Learning, Generative AI, MERN Stack & Data Structures and Algorithms.
-- 👯 I'm looking to collaborate on: Python Development, AI/ML, GenAI and Full Stack Web Development Projects.
-- 🤔 I'm looking for help with: Building scalable applications, AI-powered solutions and real-world software projects.
-- 💬 Ask me about: Python, Java, HTML, CSS, JavaScript, React, FastAPI, SQL, MongoDB and AI/ML.
-- 📫 How to reach me: Santrix.verse@gmail.com
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I Love Coding, Building Things and Turning Ideas into Reality! 💻🔥
+**- 🔭 I'm currently working on:"** BreatheEasy – AI-Based Air Quality Forecasting Platform.
+**- 🌱 I'm currently learning:** Python, Artificial Intelligence, Machine Learning, Generative AI, MERN Stack & Data Structures and Algorithms.
+**- 👯 I'm looking to collaborate on:** Python Development, AI/ML, GenAI and Full Stack Web Development Projects.
+**- 🤔 I'm looking for help with:** Building scalable applications, AI-powered solutions and real-world software projects.
+**- 💬 Ask me about:** Python, HTML, CSS, JavaScript, React, FastAPI, SQL, MongoDB and AI/ML.
+**- 📫 How to reach me:** Santrix.verse@gmail.com
+**- 😄 Pronouns:** He/Him
+**- ⚡ Fun fact:** I Love Coding, Building Things and Turning Ideas into Reality! 💻🔥
 
 ---
 
-🚀 Believe in Learning, Building & Growing Every Day!
+**🚀 Believe in Learning, Building & Growing Every Day!**
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/San_deep_yaduvanshi_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Sandeep-yadav-5a42532a4) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Santrix.verse@gmail.com) 
